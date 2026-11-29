@@ -1,5 +1,10 @@
 # Bus Tracking System
 
+> ### 📂 Chọn tài liệu theo vị trí xem hồ sơ (Role-Based Docs)
+>
+> - 🛠️ **[Hồ sơ Kỹ thuật — IT Support / Helpdesk &amp; Triển khai](./docs/README_IT_SUPPORT.md)** *(Cách truy cập, cài đặt Docker/Local, triển khai Cloud & xử lý sự cố thực tế)*
+> - 📊 **[Hồ sơ Nghiệp vụ — Business Analyst (BA)](./docs/README_BA.md)** *(Phân quyền RBAC 3 vai trò, quy tắc tuyến/điểm đón, ràng buộc học sinh, luồng sự cố, lược đồ dữ liệu & UAT)*
+
 Hệ thống quản lý xe buýt đưa đón học sinh và theo dõi lộ trình trực tuyến theo thời gian thực (**Admin – Tài xế – Phụ huynh**).
 
 ---
